@@ -1,154 +1,129 @@
 <!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hillhead 2026 · Görüşme Rehberi</title>
+<title>Hillhead 2026 · KETMAK Görüşme Rehberi</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--km:#1F4E79;--kp:#2E7D32;--ink:#16202b;--paper:#eef0ec;--card:#fff;--line:#d6dad4;--amber:#E8A33D;--red:#C0392B;--mut:#5d6770}
+:root{--km:#1F4E79;--km2:#2c6db5;--ink:#16202b;--paper:#eef0ec;--card:#fff;--line:#d3d8d1;--amber:#E8A33D;--red:#C0392B;--mut:#5d6770}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Inter,system-ui,sans-serif;background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased}
-.wrap{max-width:1180px;margin:0 auto;padding:0 14px 64px}
-header{position:sticky;top:0;z-index:30;background:var(--ink);color:#fff;padding:13px 14px 11px;box-shadow:0 2px 14px rgba(0,0,0,.18)}
-.hd{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:13px;flex-wrap:wrap}
-.brand{font-family:Archivo;font-weight:800;letter-spacing:.5px;font-size:15px;display:flex;align-items:center;gap:7px}
-.brand .km{color:#7fb2e6}.brand .sep{opacity:.4;font-weight:500}.brand .kp{color:#86d68a}
-.ttl{font-family:Archivo;font-weight:700;font-size:13px;letter-spacing:.3px}
-.ttl small{display:block;font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:10px;opacity:.6;letter-spacing:.5px;margin-top:1px}
-.count{margin-left:auto;font-family:'IBM Plex Mono',monospace;font-size:11px;background:rgba(255,255,255,.1);padding:5px 9px;border-radius:6px}
-.bar{max-width:1180px;margin:10px auto 0;display:flex;gap:8px;align-items:center}
-#q{flex:1;font-family:Inter;font-size:13px;padding:8px 13px;border-radius:20px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.07);color:#fff}
-#q::placeholder{color:#9aa4ad}
-.fbtn{font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:600;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);padding:8px 12px;border-radius:20px;cursor:pointer;white-space:nowrap}
-.fbtn.act{background:var(--amber);color:#3a2a08;border-color:var(--amber)}
-.panel{max-width:1180px;margin:0 auto;overflow:hidden;max-height:0;transition:max-height .28s ease}
-.panel.open{max-height:1400px}
-.facet{padding:11px 0 3px;border-top:1px solid rgba(255,255,255,.09)}
-.facet:first-child{border-top:0}
-.flabel{font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:1px;text-transform:uppercase;color:#8b95a0;margin-bottom:7px}
-.chips{display:flex;gap:7px;flex-wrap:wrap}
-.chip{font-family:Inter;font-size:11.5px;font-weight:500;color:#cdd4da;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);padding:5px 11px;border-radius:16px;cursor:pointer;transition:.13s;white-space:nowrap}
-.chip:hover{background:rgba(255,255,255,.16)}
-.chip.on{background:#fff;color:var(--ink);border-color:#fff;font-weight:600}
-.chip .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:middle}
-.clear{font-family:'IBM Plex Mono',monospace;font-size:10px;color:#9aa4ad;background:none;border:0;cursor:pointer;margin:9px 0 4px;text-decoration:underline}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(335px,1fr));gap:13px;margin-top:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;position:relative;transition:.16s}
-.card:hover{box-shadow:0 6px 22px rgba(20,32,43,.1);transform:translateY(-1px)}
+body{font-family:Inter,system-ui,sans-serif;background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased;font-size:16px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 16px 70px}
+header{position:sticky;top:0;z-index:20;background:var(--km);color:#fff;padding:18px 16px 15px;box-shadow:0 2px 16px rgba(0,0,0,.2)}
+.hd{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{font-family:Archivo;font-weight:800;letter-spacing:1px;font-size:22px}
+.ttl{font-family:Archivo;font-weight:700;font-size:16px;letter-spacing:.3px;opacity:.95}
+.ttl small{display:block;font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:12px;opacity:.7;letter-spacing:.6px;margin-top:2px}
+.count{margin-left:auto;font-family:'IBM Plex Mono',monospace;font-size:13px;background:rgba(255,255,255,.15);padding:7px 12px;border-radius:7px}
+.controls{max-width:1200px;margin:14px auto 0;display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+.glabel{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.8px;opacity:.8;text-transform:uppercase;margin-right:2px}
+.gbtn{font-family:Inter;font-size:14px;font-weight:600;color:#dbe6f1;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);padding:9px 16px;border-radius:22px;cursor:pointer;transition:.14s;white-space:nowrap}
+.gbtn:hover{background:rgba(255,255,255,.2)}
+.gbtn.on{background:#fff;color:var(--km);border-color:#fff}
+#q{flex:1;min-width:170px;font-family:Inter;font-size:15px;padding:10px 16px;border-radius:22px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.1);color:#fff}
+#q::placeholder{color:#cdd9e6}
+.section{margin-top:26px}
+.shead{display:flex;align-items:center;gap:11px;padding:9px 2px 11px;border-bottom:2px solid var(--ink)}
+.shead .lbl{font-family:Archivo;font-weight:800;font-size:19px;letter-spacing:-.2px}
+.shead .num{font-family:'IBM Plex Mono',monospace;font-size:13px;color:#fff;background:var(--ink);padding:3px 9px;border-radius:11px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:18px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;position:relative;transition:.16s}
+.card:hover{box-shadow:0 8px 26px rgba(20,32,43,.12);transform:translateY(-1px)}
 .card.done{opacity:.5;filter:saturate(.4)}
-.rail{width:6px;flex:0 0 6px}
-.body{padding:13px 14px 14px;flex:1;min-width:0}
-.top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
-.fname{font-family:Archivo;font-weight:800;font-size:17px;line-height:1.13;letter-spacing:-.2px}
-.own{font-size:11.5px;color:var(--mut);margin-top:3px}
-.meta{font-size:11px;color:var(--mut);margin-top:5px;display:flex;align-items:center;gap:5px;flex-wrap:wrap}
-.pill{background:#eef1ee;border:1px solid var(--line);border-radius:11px;padding:2px 7px;font-size:10px}
-.stand{font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:12px;color:#fff;background:var(--ink);padding:7px 9px 6px;border-radius:7px;text-align:center;white-space:nowrap;line-height:1}
-.stand small{display:block;font-size:8px;letter-spacing:1.5px;opacity:.55;font-weight:500;margin-bottom:3px}
-.tierbadge{display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:9.5px;font-weight:600;letter-spacing:.3px;padding:3px 7px;border-radius:5px;margin-top:9px;color:#fff}
+.rail{width:8px;flex:0 0 8px}
+.body{padding:18px 19px 18px;flex:1;min-width:0}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:13px}
+.fname{font-family:Archivo;font-weight:800;font-size:23px;line-height:1.14;letter-spacing:-.3px}
+.own{font-size:14.5px;color:var(--mut);margin-top:5px;font-weight:500}
+.meta{font-size:13.5px;color:var(--mut);margin-top:9px;display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.pill{background:#eef1ee;border:1px solid var(--line);border-radius:13px;padding:3px 10px;font-size:12.5px}
+.stand{font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:16px;color:#fff;background:var(--ink);padding:9px 12px 8px;border-radius:9px;text-align:center;white-space:nowrap;line-height:1}
+.stand small{display:block;font-size:9.5px;letter-spacing:2px;opacity:.55;font-weight:500;margin-bottom:4px}
+.tierbadge{display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;letter-spacing:.3px;padding:5px 11px;border-radius:7px;margin-top:13px;color:#fff}
 .kontak{background:var(--amber)!important;color:#3a2a08!important}
-.neden{font-size:12.5px;line-height:1.4;margin-top:10px;color:#26323d}
-.note{font-size:11px;line-height:1.35;margin-top:6px;color:var(--mut);font-style:italic}
-.prod{margin-top:10px}
-.plabel{font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.5px;font-weight:600;text-transform:uppercase;margin-bottom:4px}
-.plabel.km{color:var(--km)}.plabel.kp{color:var(--kp)}
-.tags{display:flex;flex-wrap:wrap;gap:5px}
-.tag{font-size:10px;padding:3px 8px;border-radius:12px;font-weight:500;line-height:1.3}
-.tag.km{background:#e8f0f8;color:var(--km);border:1px solid #cfe0f0}
-.tag.kp{background:#e7f3e8;color:var(--kp);border:1px solid #cde9cf}
-.foot{margin-top:12px;display:flex;align-items:center;gap:8px;border-top:1px dashed var(--line);padding-top:10px;flex-wrap:wrap}
-.ct{font-family:Inter;font-size:11.5px;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:4px;padding:4px 9px;border-radius:14px;border:1px solid var(--line);color:var(--km)}
-.ct:hover{background:#f2f5f8}
-.ct.tel{color:#444}.ct.mail{color:var(--kp)}
-.visit{font-family:Inter;font-size:11.5px;font-weight:600;color:var(--mut);cursor:pointer;display:flex;align-items:center;gap:6px;user-select:none;margin-left:auto}
-.visit .box{width:16px;height:16px;border:2px solid var(--line);border-radius:5px;display:grid;place-items:center;transition:.13s}
-.card.done .visit .box{background:var(--kp);border-color:var(--kp)}
-.card.done .visit .box::after{content:"✓";color:#fff;font-size:11px;font-weight:700}
-.card.done .visit{color:var(--kp)}
-.empty{text-align:center;color:var(--mut);font-size:14px;padding:50px 0;grid-column:1/-1}
-@media print{header{position:static}.bar,.panel,.visit,.fbtn{display:none}.card{break-inside:avoid;box-shadow:none}.grid{grid-template-columns:repeat(2,1fr)}}
+.neden{font-size:15px;line-height:1.45;margin-top:15px;color:#222d38}
+.note{font-size:13.5px;line-height:1.4;margin-top:9px;color:var(--mut);font-style:italic}
+.prod{margin-top:14px}
+.plabel{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.6px;font-weight:600;text-transform:uppercase;margin-bottom:7px;color:var(--km)}
+.tags{display:flex;flex-wrap:wrap;gap:7px}
+.tag{font-size:12.5px;padding:5px 11px;border-radius:14px;font-weight:500;line-height:1.3;background:#e8f0f8;color:var(--km);border:1px solid #cfe0f0}
+.foot{margin-top:17px;display:flex;align-items:center;gap:10px;border-top:1px dashed var(--line);padding-top:15px;flex-wrap:wrap}
+.ct{font-family:Inter;font-size:13.5px;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:5px;padding:6px 12px;border-radius:16px;border:1px solid var(--line);color:var(--km)}
+.ct:hover{background:#f2f5f8}.ct.tel{color:#3c3c3c}.ct.mail{color:#3c3c3c}
+.visit{font-family:Inter;font-size:14px;font-weight:600;color:var(--mut);cursor:pointer;display:flex;align-items:center;gap:9px;user-select:none;margin-left:auto}
+.visit .box{width:21px;height:21px;border:2px solid var(--line);border-radius:6px;display:grid;place-items:center;transition:.14s}
+.card.done .visit .box{background:var(--km);border-color:var(--km)}
+.card.done .visit .box::after{content:"✓";color:#fff;font-size:14px;font-weight:700}
+.card.done .visit{color:var(--km)}
+.empty{text-align:center;color:var(--mut);font-size:16px;padding:60px 0}
+@media print{header{position:static}.controls,.visit{display:none}.card{break-inside:avoid;box-shadow:none}.grid{grid-template-columns:repeat(2,1fr)}}
 </style></head><body>
 <header>
  <div class="hd">
-  <div class="brand"><span class="km">KETMAK</span><span class="sep">×</span><span class="kp">KETPOL</span></div>
-  <div class="ttl">Görüşme Rehberi<small>HILLHEAD 2026 · BUXTON · 23–25 HAZ</small></div>
+  <div class="brand">KETMAK</div>
+  <div class="ttl">Görüşme Rehberi<small>HILLHEAD 2026 · BUXTON · 23–25 HAZIRAN · 26 HEDEF FİRMA</small></div>
   <div class="count" id="count"></div>
  </div>
- <div class="bar">
+ <div class="controls">
+  <span class="glabel">Grupla:</span>
+  <button class="gbtn on" data-g="tier">Öncelik</button>
+  <button class="gbtn" data-g="mense">Ülkelere göre</button>
+  <button class="gbtn" data-g="zone">Bölgelere göre</button>
+  <button class="gbtn" data-g="sizeTier">Size'a göre</button>
+  <button class="gbtn" data-g="market">İş yaptıkları ülkelere</button>
+  <button class="gbtn" data-g="segment">Müşterilerine göre</button>
   <input id="q" placeholder="Firma ara…">
-  <button class="fbtn" id="ftog">⚙ Filtreler</button>
  </div>
- <div class="panel" id="panel"></div>
 </header>
-<div class="wrap"><div class="grid" id="grid"></div></div>
+<div class="wrap" id="wrap"></div>
 <script>
-const DATA=[{"firma": "AGGPRO", "tier": 1, "stand": "L1", "mense": "İngiltere", "sektor": "Agrega / Kum (Üretici / Saha)", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Müdür mail attı — randevu/temas var", "temas": true, "km": "Thickener / Koyulaştırıcı, Filtrepres Makinesi, Dozlama Ünitesi & Pompası", "kp": "Anyonik/Katyonik Flokülant, Koagülant, Filtrepres & Filtre Bezleri", "flag": "🇬🇧", "own": "Bayi (yıkama+kırma)", "our": ["Agrega/Kum", "C&D Geri Dönüşüm"], "market": "İngiltere", "web": "https://agg-pro.com", "tel": "01827 280139", "mail": "sales@agg-pro.com", "note": "McCloskey/MWS yıkama bayisi", "zone": "L"}, {"firma": "PowerX Equipment", "tier": 1, "stand": "X7", "mense": "İngiltere", "sektor": "Agrega / Kum, C&D Geri Dönüşüm", "olcek": "Orta, UK entegratörü (AKW + MS partneri)", "neden": "Müdür mail attı — randevu/temas var", "temas": true, "km": "Tikiner (Koyulaştırıcı), Dozlama Ünitesi & Pompası", "kp": "Katyonik Flokülant, Koagülant", "flag": "🇬🇧", "own": "Yıkama + su arıtma entegratör", "our": ["Agrega/Kum", "C&D Geri Dönüşüm", "Su Arıtma"], "market": "İngiltere/İrlanda", "web": "https://pxequip.com", "tel": "", "mail": "info@pxequip.com", "note": "Washing+filtrepres+su geri kazanım kuruyor (Matec ROBOWASH)", "zone": "X"}, {"firma": "Bruce Materials Processing Solutions", "tier": 1, "stand": "C21", "mense": "İngiltere", "sektor": "Agrega / Kum, Madencilik", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Müdür mail attı — randevu/temas var", "temas": true, "km": "Thickener / Koyulaştırıcı, Filtrepres Makinesi, Dozlama Ünitesi & Pompası", "kp": "Anyonik/Katyonik Flokülant, Koagülant, Filtrepres & Filtre Bezleri", "flag": "🇬🇧", "own": "Yıkama/ıslak işleme tesisi", "our": ["Agrega/Kum", "C&D Geri Dönüşüm", "Su Arıtma", "Madencilik"], "market": "İngiltere/İrlanda + ihracat", "web": "https://bruce-eng.co.uk", "tel": "028 8676 3684", "mail": "", "note": "Kendi thickener (BWT) + Tecnoidea flokülant ortağı", "zone": "C"}, {"firma": "Parnaby Cyclones", "tier": 1, "stand": "N3", "mense": "İngiltere", "sektor": "C&D Geri Dönüşüm, Agrega / Kum, Su Arıtma / Belediye", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Müdür mail attı — randevu/temas var", "temas": true, "km": "Tikiner (Koyulaştırıcı), Sedimantasyon Tankı, Çamur / Turbo / Drenaj Pompaları", "kp": "Anyonik Flokülant, Katyonik Flokülant, Koagülant", "flag": "🇬🇧", "own": "Yıkama/siklon, C&D", "our": ["C&D Geri Dönüşüm", "Agrega/Kum", "Su Arıtma", "Madencilik"], "market": "İngiltere", "web": "https://www.parnaby.co.uk", "tel": "", "mail": "", "note": "", "zone": "N"}, {"firma": "Astec Industries", "tier": 1, "stand": "J11 / E11", "mense": "ABD", "sektor": "Agrega / Kum", "olcek": "Büyük (halka açık, ~1 milyar $ ciro)", "neden": "Müdür mail attı — randevu/temas var", "temas": true, "km": "", "kp": "Katyonik Flokülant", "flag": "🇺🇸", "own": "Kırma-eleme + asfalt", "our": ["Agrega/Kum", "Madencilik"], "market": "Küresel", "web": "https://www.astecindustries.com", "tel": "", "mail": "", "note": "", "zone": "J"}, {"firma": "Fujian South Highway Machinery Co Ltd", "tier": 1, "stand": "PB28", "mense": "Çin", "sektor": "Mobil Ekipman / Agrega / Kum", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Müdür mail attı (NFLG) — randevu/temas var", "temas": true, "km": "Thickener / Koyulaştırıcı, Filtrepres Makinesi, Dozlama Ünitesi & Pompası", "kp": "Anyonik/Katyonik Flokülant, Koagülant, Filtrepres & Filtre Bezleri", "flag": "🇨🇳", "own": "Kum yapma & yıkama tesisi (NFLG)", "our": ["Agrega/Kum"], "market": "Küresel (Asya/ihracat)", "web": "https://www.nflg.com", "tel": "", "mail": "", "note": "NFLG markası", "zone": "PB"}, {"firma": "Mesda", "tier": 1, "stand": "J2", "mense": "Çin", "sektor": "Beton & Hazır Beton", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Müdür mail attı — randevu/temas var", "temas": true, "km": "Thickener / Koyulaştırıcı, Filtrepres Makinesi, Dozlama Ünitesi & Pompası", "kp": "Anyonik/Katyonik Flokülant, Koagülant, Filtrepres & Filtre Bezleri", "flag": "🇨🇳", "own": "Çamur(slurry) ayırma + beton", "our": ["Su Arıtma", "Endüstriyel Proses", "C&D Geri Dönüşüm"], "market": "Küresel (ihracat)", "web": "", "tel": "", "mail": "", "note": "Web teyit edilmeli", "zone": "J"}, {"firma": "Atlantic Pumps", "tier": 1, "stand": "A12", "mense": "İngiltere", "sektor": "Su Arıtma / Belediye, Endüstriyel Proses", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Müdür mail attı — randevu/temas var", "temas": true, "km": "Çamur / Turbo / Drenaj Pompaları", "kp": "", "flag": "🇬🇧", "own": "Pompa (slurry/dewatering)", "our": ["Su Arıtma", "Agrega/Kum", "Madencilik"], "market": "İngiltere", "web": "https://www.atlanticpumps.co.uk", "tel": "", "mail": "", "note": "", "zone": "A"}, {"firma": "CDE Group", "tier": 2, "stand": "A11", "mense": "İngiltere", "sektor": "Agrega / Kum, C&D Geri Dönüşüm, Madencilik", "olcek": "2.000+ proje, 100+ ülke", "neden": "Islak işleme/yıkama tesisi — thickener+filtrepres+flokülant doğrudan müşteri", "temas": false, "km": "Tikiner (Koyulaştırıcı), Dozlama Ünitesi & Pompası", "kp": "Anyonik Flokülant, Katyonik Flokülant, Koagülant, Filtrepres & Filtre Bezleri", "flag": "🇬🇧", "own": "Islak işleme/yıkama tesisi", "our": ["Agrega/Kum", "C&D Geri Dönüşüm", "Madencilik"], "market": "Küresel (100+ ülke)", "web": "https://www.cdegroup.com", "tel": "", "mail": "", "note": "Sektör lideri", "zone": "A"}, {"firma": "Terex Washing Systems", "tier": 2, "stand": "L6", "mense": "İngiltere", "sektor": "Agrega / Kum, C&D Geri Dönüşüm", "olcek": "60+ yıl, Terex Corporation çatısı", "neden": "Kum yıkama tesisi — proses suyu geri kazanımı flokülant/filtrepres", "temas": false, "km": "Tikiner (Koyulaştırıcı), Dozlama Ünitesi & Pompası", "kp": "Anyonik Flokülant, Koagülant", "flag": "🇬🇧", "own": "Yıkama tesisi", "our": ["Agrega/Kum", "C&D Geri Dönüşüm"], "market": "Küresel", "web": "https://www.terex.com", "tel": "", "mail": "", "note": "", "zone": "L"}, {"firma": "McLanahan", "tier": 2, "stand": "J4", "mense": "ABD", "sektor": "Agrega / Kum, Madencilik", "olcek": "1835'ten beri, 6. nesil aile şirketi", "neden": "Yıkama & susuzlaştırma sistemleri — doğrudan müşteri", "temas": false, "km": "Tikiner (Koyulaştırıcı), Sedimantasyon Tankı, Filtrepres Makinesi", "kp": "Anyonik Flokülant, Katyonik Flokülant, Filtrepres & Filtre Bezleri", "flag": "🇺🇸", "own": "Yıkama & susuzlaştırma", "our": ["Agrega/Kum", "Madencilik"], "market": "Küresel", "web": "https://www.mclanahan.com", "tel": "", "mail": "", "note": "", "zone": "J"}, {"firma": "Maskin Mekano", "tier": 2, "stand": "M10", "mense": "İsveç", "sektor": "Agrega / Kum, Madencilik, Su Arıtma / Belediye", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Yıkama-eleme tesisi — proses suyu müşterisi", "temas": false, "km": "Tikiner (Koyulaştırıcı), Dozlama Ünitesi & Pompası", "kp": "Anyonik Flokülant, Koagülant", "flag": "🇸🇪", "own": "Yıkama-eleme tesisi", "our": ["Agrega/Kum", "Madencilik"], "market": "Avrupa/İskandinavya", "web": "https://www.maskinmekano.se", "tel": "", "mail": "", "note": "", "zone": "M"}, {"firma": "DUO Group", "tier": 2, "stand": "J1", "mense": "İngiltere", "sektor": "Agrega / Kum, Su Arıtma / Belediye", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Yıkama & işleme tesisi — flokülant/thickener müşterisi", "temas": false, "km": "Tikiner (Koyulaştırıcı), Dozlama Ünitesi & Pompası", "kp": "Anyonik Flokülant, Koagülant", "flag": "🇬🇧", "own": "Yıkama & işleme (+dağıtım)", "our": ["Agrega/Kum", "C&D Geri Dönüşüm", "Su Arıtma"], "market": "İngiltere", "web": "https://www.duogroup.com", "tel": "", "mail": "", "note": "", "zone": "J"}, {"firma": "Kelly Tanks", "tier": 2, "stand": "A7", "mense": "İngiltere", "sektor": "Su Arıtma / Belediye, C&D Geri Dönüşüm, Agrega / Kum", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Şantiye su arıtma/silt yönetimi — doğrudan flokülant/koagülant", "temas": false, "km": "Sedimantasyon Tankı, Tikiner (Koyulaştırıcı), Ket-Kompakt Arıtma", "kp": "Koagülant, Anyonik Flokülant", "flag": "🇬🇧", "own": "Şantiye su arıtma / silt yönetimi", "our": ["Su Arıtma", "C&D Geri Dönüşüm", "Agrega/Kum"], "market": "İngiltere", "web": "https://www.kellytanks.co.uk", "tel": "", "mail": "", "note": "Doğrudan flokülant/koagülant kullanıcısı", "zone": "A"}, {"firma": "Wheelwash Ltd", "tier": 2, "stand": "H12", "mense": "İngiltere", "sektor": "Agrega / Kum, Su Arıtma / Belediye, C&D Geri Dönüşüm", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Tekerlek yıkama suyu geri kazanımı — flokülant", "temas": false, "km": "Tikiner (Koyulaştırıcı), Dozlama Ünitesi & Pompası", "kp": "Anyonik Flokülant, Koagülant", "flag": "🇬🇧", "own": "Tekerlek yıkama / su geri kazanım", "our": ["Agrega/Kum", "Su Arıtma", "C&D Geri Dönüşüm"], "market": "İngiltere + ihracat", "web": "https://www.wheelwash.com", "tel": "", "mail": "", "note": "", "zone": "H"}, {"firma": "Mineral Engineering Processes (MEP)", "tier": 2, "stand": "PB46", "mense": "İngiltere", "sektor": "Agrega / Kum, Su Arıtma / Belediye", "olcek": "Orta, UK odaklı", "neden": "Yıkama tesisi (UK) — su geri kazanımı", "temas": false, "km": "Tikiner (Koyulaştırıcı), Sedimantasyon Tankı", "kp": "Anyonik Flokülant, Koagülant, Filtrepres & Filtre Bezleri", "flag": "🇬🇧", "own": "Yıkama tesisi / su geri kazanım", "our": ["Agrega/Kum", "Su Arıtma"], "market": "İngiltere", "web": "", "tel": "", "mail": "", "note": "Web teyit edilmeli", "zone": "PB"}, {"firma": "Powerscreen", "tier": 3, "stand": "H6", "mense": "İngiltere", "sektor": "Agrega / Kum", "olcek": "Büyük (Terex grubu markası)", "neden": "Büyük mobil kırma-eleme OEM — kırma sonrası ince atık müşterisi", "temas": false, "km": "", "kp": "", "flag": "🇬🇧", "own": "Mobil kırma-eleme", "our": ["Agrega/Kum", "Madencilik"], "market": "Küresel", "web": "https://www.powerscreen.com", "tel": "", "mail": "", "note": "60. yıl; Blue Group UK distribütörü", "zone": "H"}, {"firma": "Sandvik", "tier": 3, "stand": "M15", "mense": "İsveç", "sektor": "Madencilik, Agrega / Kum", "olcek": "Çok büyük (global, ~10 milyar $ ciro)", "neden": "Global kırma-eleme & maden zenginleştirme — müşteri/iş birliği", "temas": false, "km": "Tikiner (Koyulaştırıcı)", "kp": "Anyonik Flokülant", "flag": "🇸🇪", "own": "Kırma-eleme + maden zenginleştirme", "our": ["Madencilik", "Agrega/Kum"], "market": "Küresel", "web": "https://www.rockprocessing.sandvik", "tel": "", "mail": "", "note": "", "zone": "M"}, {"firma": "McCloskey International", "tier": 3, "stand": "L1", "mense": "Kanada", "sektor": "Agrega / Kum, Madencilik", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Mobil kırma-eleme OEM — müşteri", "temas": false, "km": "", "kp": "", "flag": "🇨🇦", "own": "Mobil kırma-eleme", "our": ["Agrega/Kum", "Madencilik", "C&D Geri Dönüşüm"], "market": "Küresel", "web": "https://www.mccloskeyinternational.com", "tel": "", "mail": "", "note": "", "zone": "L"}, {"firma": "Finlay", "tier": 3, "stand": "L3", "mense": "İngiltere", "sektor": "Agrega / Kum, Madencilik", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Terex Finlay kırma-eleme OEM — müşteri", "temas": false, "km": "", "kp": "", "flag": "🇬🇧", "own": "Mobil kırma-eleme (Terex Finlay)", "our": ["Agrega/Kum", "Madencilik"], "market": "Küresel", "web": "https://www.finlay.com", "tel": "", "mail": "", "note": "", "zone": "L"}, {"firma": "Pilot Crushtec International", "tier": 3, "stand": "M3", "mense": "Güney Afrika", "sektor": "Agrega / Kum, Madencilik", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Kırma-eleme-yıkama tesisi (Afrika pazarı) — müşteri", "temas": false, "km": "", "kp": "", "flag": "🇿🇦", "own": "Kırma-eleme-yıkama", "our": ["Agrega/Kum", "Madencilik"], "market": "Afrika + ihracat", "web": "https://pilotcrushtec.com", "tel": "", "mail": "", "note": "", "zone": "M"}, {"firma": "SBM Mineral Processing", "tier": 3, "stand": "M10", "mense": "Avusturya", "sektor": "Agrega / Kum, Madencilik", "olcek": "Orta", "neden": "Kırma-eleme & komple tesis — müşteri", "temas": false, "km": "Tikiner (Koyulaştırıcı)", "kp": "Anyonik Flokülant, Koagülant", "flag": "🇦🇹", "own": "Kırma-eleme komple tesis", "our": ["Agrega/Kum", "Madencilik"], "market": "Avrupa/küresel", "web": "https://www.sbm-mp.at", "tel": "", "mail": "", "note": "", "zone": "M"}, {"firma": "MB Crusher", "tier": 3, "stand": "A34", "mense": "İtalya", "sektor": "Agrega / Kum, C&D Geri Dönüşüm", "olcek": "Orta-büyük", "neden": "Kırıcı kova — kırma sonrası ince malzeme bağlantısı", "temas": false, "km": "", "kp": "", "flag": "🇮🇹", "own": "Kırıcı kova / ataşman", "our": ["Agrega/Kum", "C&D Geri Dönüşüm", "Madencilik"], "market": "Küresel", "web": "https://www.mbcrusher.com", "tel": "", "mail": "", "note": "", "zone": "A"}, {"firma": "Fabo Global", "tier": 4, "stand": "N4", "mense": "Türkiye", "sektor": "Agrega / Kum, Madencilik, Su Arıtma / Belediye", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Türk kırma-eleme-yıkama tesisi — müşteri + networking", "temas": false, "km": "Tikiner (Koyulaştırıcı), Dozlama Ünitesi & Pompası", "kp": "Anyonik Flokülant, Koagülant", "flag": "🇹🇷", "own": "Kırma-eleme-yıkama komple tesis", "our": ["Agrega/Kum", "Madencilik", "Su Arıtma"], "market": "Türkiye + ihracat", "web": "https://www.fabo.com.tr", "tel": "", "mail": "", "note": "Türk üretici — networking", "zone": "N"}, {"firma": "Polygonmach", "tier": 4, "stand": "RB16", "mense": "Türkiye", "sektor": "Agrega / Kum, Madencilik, Su Arıtma / Belediye", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Türk kırma-eleme-yıkama tesisi — müşteri + networking", "temas": false, "km": "Tikiner (Koyulaştırıcı), Dozlama Ünitesi & Pompası", "kp": "Anyonik Flokülant, Koagülant", "flag": "🇹🇷", "own": "Kırma-eleme-yıkama komple tesis", "our": ["Agrega/Kum", "Madencilik"], "market": "Türkiye + ihracat", "web": "https://www.polygonmach.com", "tel": "", "mail": "", "note": "Türk üretici — networking", "zone": "RB"}, {"firma": "E-MAK", "tier": 4, "stand": "A18", "mense": "Türkiye", "sektor": "Agrega / Kum, Endüstriyel Proses", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Türk yıkama/eleme üreticisi — müşteri + networking", "temas": false, "km": "", "kp": "", "flag": "🇹🇷", "own": "Yıkama/eleme + mikser", "our": ["Agrega/Kum", "Endüstriyel Proses"], "market": "Türkiye + ihracat", "web": "", "tel": "", "mail": "", "note": "Türk üretici — web teyit edilmeli", "zone": "A"}];
+const DATA=[{"firma": "AGGPRO", "tier": 1, "stand": "L1", "mense": "İngiltere", "sektor": "Agrega / Kum (Üretici / Saha)", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Müdür mail attı — randevu/temas var", "temas": true, "km": "Thickener / Koyulaştırıcı, Filtrepres Makinesi, Dozlama Ünitesi & Pompası", "flag": "🇬🇧", "own": "Bayi (yıkama+kırma)", "our": ["Agrega/Kum", "C&D Geri Dönüşüm"], "market": "İngiltere", "web": "https://agg-pro.com", "tel": "01827 280139", "mail": "sales@agg-pro.com", "note": "McCloskey/MWS yıkama bayisi", "zone": "L", "segment": "Agrega/kum ocakları", "sizeTier": "KOBİ"}, {"firma": "PowerX Equipment", "tier": 1, "stand": "X7", "mense": "İngiltere", "sektor": "Agrega / Kum, C&D Geri Dönüşüm", "olcek": "Orta, UK entegratörü (AKW + MS partneri)", "neden": "Müdür mail attı — randevu/temas var", "temas": true, "km": "Tikiner (Koyulaştırıcı), Dozlama Ünitesi & Pompası", "flag": "🇬🇧", "own": "Yıkama + su arıtma entegratör", "our": ["Agrega/Kum", "C&D Geri Dönüşüm", "Su Arıtma"], "market": "İngiltere/İrlanda", "web": "https://pxequip.com", "tel": "", "mail": "info@pxequip.com", "note": "Washing+filtrepres+su geri kazanım kuruyor (Matec ROBOWASH)", "zone": "X", "segment": "Agrega/kum ocakları", "sizeTier": "Orta"}, {"firma": "Bruce Materials Processing Solutions", "tier": 1, "stand": "C21", "mense": "İngiltere", "sektor": "Agrega / Kum, Madencilik", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Müdür mail attı — randevu/temas var", "temas": true, "km": "Thickener / Koyulaştırıcı, Filtrepres Makinesi, Dozlama Ünitesi & Pompası", "flag": "🇬🇧", "own": "Yıkama/ıslak işleme tesisi", "our": ["Agrega/Kum", "C&D Geri Dönüşüm", "Su Arıtma", "Madencilik"], "market": "İngiltere/İrlanda + ihracat", "web": "https://bruce-eng.co.uk", "tel": "028 8676 3684", "mail": "", "note": "Kendi thickener (BWT) + Tecnoidea flokülant ortağı", "zone": "C", "segment": "Agrega/kum ocakları", "sizeTier": "KOBİ"}, {"firma": "Parnaby Cyclones", "tier": 1, "stand": "N3", "mense": "İngiltere", "sektor": "C&D Geri Dönüşüm, Agrega / Kum, Su Arıtma / Belediye", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Müdür mail attı — randevu/temas var", "temas": true, "km": "Tikiner (Koyulaştırıcı), Sedimantasyon Tankı, Çamur / Turbo / Drenaj Pompaları", "flag": "🇬🇧", "own": "Yıkama/siklon, C&D", "our": ["C&D Geri Dönüşüm", "Agrega/Kum", "Su Arıtma", "Madencilik"], "market": "İngiltere", "web": "https://www.parnaby.co.uk", "tel": "", "mail": "", "note": "", "zone": "N", "segment": "C&D / geri dönüşüm", "sizeTier": "KOBİ"}, {"firma": "Astec Industries", "tier": 1, "stand": "J11 / E11", "mense": "ABD", "sektor": "Agrega / Kum", "olcek": "Büyük (halka açık, ~1 milyar $ ciro)", "neden": "Müdür mail attı — randevu/temas var", "temas": true, "km": "", "flag": "🇺🇸", "own": "Kırma-eleme + asfalt", "our": ["Agrega/Kum", "Madencilik"], "market": "Küresel", "web": "https://www.astecindustries.com", "tel": "", "mail": "", "note": "", "zone": "J", "segment": "Agrega/kum ocakları", "sizeTier": "Büyük"}, {"firma": "Fujian South Highway Machinery Co Ltd", "tier": 1, "stand": "PB28", "mense": "Çin", "sektor": "Mobil Ekipman / Agrega / Kum", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Müdür mail attı (NFLG) — randevu/temas var", "temas": true, "km": "Thickener / Koyulaştırıcı, Filtrepres Makinesi, Dozlama Ünitesi & Pompası", "flag": "🇨🇳", "own": "Kum yapma & yıkama tesisi (NFLG)", "our": ["Agrega/Kum"], "market": "Küresel (Asya/ihracat)", "web": "https://www.nflg.com", "tel": "", "mail": "", "note": "NFLG markası", "zone": "PB", "segment": "Agrega/kum ocakları", "sizeTier": "KOBİ"}, {"firma": "Mesda", "tier": 1, "stand": "J2", "mense": "Çin", "sektor": "Beton & Hazır Beton", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Müdür mail attı — randevu/temas var", "temas": true, "km": "Thickener / Koyulaştırıcı, Filtrepres Makinesi, Dozlama Ünitesi & Pompası", "flag": "🇨🇳", "own": "Çamur(slurry) ayırma + beton", "our": ["Su Arıtma", "Endüstriyel Proses", "C&D Geri Dönüşüm"], "market": "Küresel (ihracat)", "web": "", "tel": "", "mail": "", "note": "Web teyit edilmeli", "zone": "J", "segment": "Beton / hazır beton", "sizeTier": "KOBİ"}, {"firma": "Atlantic Pumps", "tier": 1, "stand": "A12", "mense": "İngiltere", "sektor": "Su Arıtma / Belediye, Endüstriyel Proses", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Müdür mail attı — randevu/temas var", "temas": true, "km": "Çamur / Turbo / Drenaj Pompaları", "flag": "🇬🇧", "own": "Pompa (slurry/dewatering)", "our": ["Su Arıtma", "Agrega/Kum", "Madencilik"], "market": "İngiltere", "web": "https://www.atlanticpumps.co.uk", "tel": "", "mail": "", "note": "", "zone": "A", "segment": "Agrega/kum ocakları", "sizeTier": "KOBİ"}, {"firma": "CDE Group", "tier": 2, "stand": "A11", "mense": "İngiltere", "sektor": "Agrega / Kum, C&D Geri Dönüşüm, Madencilik", "olcek": "2.000+ proje, 100+ ülke", "neden": "Islak işleme/yıkama tesisi — thickener+filtrepres+flokülant doğrudan müşteri", "temas": false, "km": "Tikiner (Koyulaştırıcı), Dozlama Ünitesi & Pompası", "flag": "🇬🇧", "own": "Islak işleme/yıkama tesisi", "our": ["Agrega/Kum", "C&D Geri Dönüşüm", "Madencilik"], "market": "Küresel (100+ ülke)", "web": "https://www.cdegroup.com", "tel": "", "mail": "", "note": "Sektör lideri", "zone": "A", "segment": "Agrega/kum ocakları", "sizeTier": "Çok büyük"}, {"firma": "Terex Washing Systems", "tier": 2, "stand": "L6", "mense": "İngiltere", "sektor": "Agrega / Kum, C&D Geri Dönüşüm", "olcek": "60+ yıl, Terex Corporation çatısı", "neden": "Kum yıkama tesisi — proses suyu geri kazanımı flokülant/filtrepres", "temas": false, "km": "Tikiner (Koyulaştırıcı), Dozlama Ünitesi & Pompası", "flag": "🇬🇧", "own": "Yıkama tesisi", "our": ["Agrega/Kum", "C&D Geri Dönüşüm"], "market": "Küresel", "web": "https://www.terex.com", "tel": "", "mail": "", "note": "", "zone": "L", "segment": "Agrega/kum ocakları", "sizeTier": "Diğer"}, {"firma": "McLanahan", "tier": 2, "stand": "J4", "mense": "ABD", "sektor": "Agrega / Kum, Madencilik", "olcek": "1835'ten beri, 6. nesil aile şirketi", "neden": "Yıkama & susuzlaştırma sistemleri — doğrudan müşteri", "temas": false, "km": "Tikiner (Koyulaştırıcı), Sedimantasyon Tankı, Filtrepres Makinesi", "flag": "🇺🇸", "own": "Yıkama & susuzlaştırma", "our": ["Agrega/Kum", "Madencilik"], "market": "Küresel", "web": "https://www.mclanahan.com", "tel": "", "mail": "", "note": "", "zone": "J", "segment": "Madenler", "sizeTier": "Diğer"}, {"firma": "Maskin Mekano", "tier": 2, "stand": "M10", "mense": "İsveç", "sektor": "Agrega / Kum, Madencilik, Su Arıtma / Belediye", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Yıkama-eleme tesisi — proses suyu müşterisi", "temas": false, "km": "Tikiner (Koyulaştırıcı), Dozlama Ünitesi & Pompası", "flag": "🇸🇪", "own": "Yıkama-eleme tesisi", "our": ["Agrega/Kum", "Madencilik"], "market": "Avrupa/İskandinavya", "web": "https://www.maskinmekano.se", "tel": "", "mail": "", "note": "", "zone": "M", "segment": "Agrega/kum ocakları", "sizeTier": "KOBİ"}, {"firma": "DUO Group", "tier": 2, "stand": "J1", "mense": "İngiltere", "sektor": "Agrega / Kum, Su Arıtma / Belediye", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Yıkama & işleme tesisi — flokülant/thickener müşterisi", "temas": false, "km": "Tikiner (Koyulaştırıcı), Dozlama Ünitesi & Pompası", "flag": "🇬🇧", "own": "Yıkama & işleme (+dağıtım)", "our": ["Agrega/Kum", "C&D Geri Dönüşüm", "Su Arıtma"], "market": "İngiltere", "web": "https://www.duogroup.com", "tel": "", "mail": "", "note": "", "zone": "J", "segment": "Agrega/kum ocakları", "sizeTier": "KOBİ"}, {"firma": "Kelly Tanks", "tier": 2, "stand": "A7", "mense": "İngiltere", "sektor": "Su Arıtma / Belediye, C&D Geri Dönüşüm, Agrega / Kum", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Şantiye su arıtma/silt yönetimi — doğrudan flokülant/koagülant", "temas": false, "km": "Sedimantasyon Tankı, Tikiner (Koyulaştırıcı), Ket-Kompakt Arıtma", "flag": "🇬🇧", "own": "Şantiye su arıtma / silt yönetimi", "our": ["Su Arıtma", "C&D Geri Dönüşüm", "Agrega/Kum"], "market": "İngiltere", "web": "https://www.kellytanks.co.uk", "tel": "", "mail": "", "note": "Doğrudan flokülant/koagülant kullanıcısı", "zone": "A", "segment": "İnşaat / şantiye su yönetimi", "sizeTier": "KOBİ"}, {"firma": "Wheelwash Ltd", "tier": 2, "stand": "H12", "mense": "İngiltere", "sektor": "Agrega / Kum, Su Arıtma / Belediye, C&D Geri Dönüşüm", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Tekerlek yıkama suyu geri kazanımı — flokülant", "temas": false, "km": "Tikiner (Koyulaştırıcı), Dozlama Ünitesi & Pompası", "flag": "🇬🇧", "own": "Tekerlek yıkama / su geri kazanım", "our": ["Agrega/Kum", "Su Arıtma", "C&D Geri Dönüşüm"], "market": "İngiltere + ihracat", "web": "https://www.wheelwash.com", "tel": "", "mail": "", "note": "", "zone": "H", "segment": "İnşaat / şantiye su yönetimi", "sizeTier": "KOBİ"}, {"firma": "Mineral Engineering Processes (MEP)", "tier": 2, "stand": "PB46", "mense": "İngiltere", "sektor": "Agrega / Kum, Su Arıtma / Belediye", "olcek": "Orta, UK odaklı", "neden": "Yıkama tesisi (UK) — su geri kazanımı", "temas": false, "km": "Tikiner (Koyulaştırıcı), Sedimantasyon Tankı", "flag": "🇬🇧", "own": "Yıkama tesisi / su geri kazanım", "our": ["Agrega/Kum", "Su Arıtma"], "market": "İngiltere", "web": "", "tel": "", "mail": "", "note": "Web teyit edilmeli", "zone": "PB", "segment": "Agrega/kum ocakları", "sizeTier": "Orta"}, {"firma": "Powerscreen", "tier": 3, "stand": "H6", "mense": "İngiltere", "sektor": "Agrega / Kum", "olcek": "Büyük (Terex grubu markası)", "neden": "Büyük mobil kırma-eleme OEM — kırma sonrası ince atık müşterisi", "temas": false, "km": "", "flag": "🇬🇧", "own": "Mobil kırma-eleme", "our": ["Agrega/Kum", "Madencilik"], "market": "Küresel", "web": "https://www.powerscreen.com", "tel": "", "mail": "", "note": "60. yıl; Blue Group UK distribütörü", "zone": "H", "segment": "Agrega/kum ocakları", "sizeTier": "Büyük"}, {"firma": "Sandvik", "tier": 3, "stand": "M15", "mense": "İsveç", "sektor": "Madencilik, Agrega / Kum", "olcek": "Çok büyük (global, ~10 milyar $ ciro)", "neden": "Global kırma-eleme & maden zenginleştirme — müşteri/iş birliği", "temas": false, "km": "Tikiner (Koyulaştırıcı)", "flag": "🇸🇪", "own": "Kırma-eleme + maden zenginleştirme", "our": ["Madencilik", "Agrega/Kum"], "market": "Küresel", "web": "https://www.rockprocessing.sandvik", "tel": "", "mail": "", "note": "", "zone": "M", "segment": "Madenler", "sizeTier": "Çok büyük"}, {"firma": "McCloskey International", "tier": 3, "stand": "L1", "mense": "Kanada", "sektor": "Agrega / Kum, Madencilik", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Mobil kırma-eleme OEM — müşteri", "temas": false, "km": "", "flag": "🇨🇦", "own": "Mobil kırma-eleme", "our": ["Agrega/Kum", "Madencilik", "C&D Geri Dönüşüm"], "market": "Küresel", "web": "https://www.mccloskeyinternational.com", "tel": "", "mail": "", "note": "", "zone": "L", "segment": "Agrega/kum ocakları", "sizeTier": "KOBİ"}, {"firma": "Finlay", "tier": 3, "stand": "L3", "mense": "İngiltere", "sektor": "Agrega / Kum, Madencilik", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Terex Finlay kırma-eleme OEM — müşteri", "temas": false, "km": "", "flag": "🇬🇧", "own": "Mobil kırma-eleme (Terex Finlay)", "our": ["Agrega/Kum", "Madencilik"], "market": "Küresel", "web": "https://www.finlay.com", "tel": "", "mail": "", "note": "", "zone": "L", "segment": "Agrega/kum ocakları", "sizeTier": "KOBİ"}, {"firma": "Pilot Crushtec International", "tier": 3, "stand": "M3", "mense": "Güney Afrika", "sektor": "Agrega / Kum, Madencilik", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Kırma-eleme-yıkama tesisi (Afrika pazarı) — müşteri", "temas": false, "km": "", "flag": "🇿🇦", "own": "Kırma-eleme-yıkama", "our": ["Agrega/Kum", "Madencilik"], "market": "Afrika + ihracat", "web": "https://pilotcrushtec.com", "tel": "", "mail": "", "note": "", "zone": "M", "segment": "Madenler", "sizeTier": "KOBİ"}, {"firma": "SBM Mineral Processing", "tier": 3, "stand": "M10", "mense": "Avusturya", "sektor": "Agrega / Kum, Madencilik", "olcek": "Orta", "neden": "Kırma-eleme & komple tesis — müşteri", "temas": false, "km": "Tikiner (Koyulaştırıcı)", "flag": "🇦🇹", "own": "Kırma-eleme komple tesis", "our": ["Agrega/Kum", "Madencilik"], "market": "Avrupa/küresel", "web": "https://www.sbm-mp.at", "tel": "", "mail": "", "note": "", "zone": "M", "segment": "Agrega/kum ocakları", "sizeTier": "Orta"}, {"firma": "MB Crusher", "tier": 3, "stand": "A34", "mense": "İtalya", "sektor": "Agrega / Kum, C&D Geri Dönüşüm", "olcek": "Orta-büyük", "neden": "Kırıcı kova — kırma sonrası ince malzeme bağlantısı", "temas": false, "km": "", "flag": "🇮🇹", "own": "Kırıcı kova / ataşman", "our": ["Agrega/Kum", "C&D Geri Dönüşüm", "Madencilik"], "market": "Küresel", "web": "https://www.mbcrusher.com", "tel": "", "mail": "", "note": "", "zone": "A", "segment": "C&D / geri dönüşüm", "sizeTier": "Orta"}, {"firma": "Fabo Global", "tier": 4, "stand": "N4", "mense": "Türkiye", "sektor": "Agrega / Kum, Madencilik, Su Arıtma / Belediye", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Türk kırma-eleme-yıkama tesisi — müşteri + networking", "temas": false, "km": "Tikiner (Koyulaştırıcı), Dozlama Ünitesi & Pompası", "flag": "🇹🇷", "own": "Kırma-eleme-yıkama komple tesis", "our": ["Agrega/Kum", "Madencilik", "Su Arıtma"], "market": "Türkiye + ihracat", "web": "https://www.fabo.com.tr", "tel": "", "mail": "", "note": "Türk üretici — networking", "zone": "N", "segment": "Agrega/kum ocakları", "sizeTier": "KOBİ"}, {"firma": "Polygonmach", "tier": 4, "stand": "RB16", "mense": "Türkiye", "sektor": "Agrega / Kum, Madencilik, Su Arıtma / Belediye", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Türk kırma-eleme-yıkama tesisi — müşteri + networking", "temas": false, "km": "Tikiner (Koyulaştırıcı), Dozlama Ünitesi & Pompası", "flag": "🇹🇷", "own": "Kırma-eleme-yıkama komple tesis", "our": ["Agrega/Kum", "Madencilik"], "market": "Türkiye + ihracat", "web": "https://www.polygonmach.com", "tel": "", "mail": "", "note": "Türk üretici — networking", "zone": "RB", "segment": "Agrega/kum ocakları", "sizeTier": "KOBİ"}, {"firma": "E-MAK", "tier": 4, "stand": "A18", "mense": "Türkiye", "sektor": "Agrega / Kum, Endüstriyel Proses", "olcek": "Küçük-orta (KOBİ, tahmini)", "neden": "Türk yıkama/eleme üreticisi — müşteri + networking", "temas": false, "km": "", "flag": "🇹🇷", "own": "Yıkama/eleme + mikser", "our": ["Agrega/Kum", "Endüstriyel Proses"], "market": "Türkiye + ihracat", "web": "", "tel": "", "mail": "", "note": "Türk üretici — web teyit edilmeli", "zone": "A", "segment": "Beton / hazır beton", "sizeTier": "KOBİ"}];
 const TIERS={1:["Kontak kuruldu","#E8A33D"],2:["Yıkama / ıslak işleme","#2E7D32"],3:["Kırma-eleme OEM","#1F4E79"],4:["Türk üretici","#C0392B"]};
-const TLBL={1:"Kontak",2:"Yıkama",3:"Kırma-eleme",4:"Türk"};
-const visited=new Set();
-const sel={tier:new Set(),mense:new Set(),market:new Set(),our:new Set(),own:new Set(),zone:new Set()};
-let query="";
-const uniq=(arr)=>[...new Set(arr)];
-const FAC=[
- {key:'tier',label:'Öncelik / tip',vals:[1,2,3,4],disp:v=>TLBL[v],dot:v=>TIERS[v][1]},
- {key:'mense',label:'Ülke menşei',vals:uniq(DATA.map(d=>d.mense)),disp:v=>v},
- {key:'market',label:'İş yaptıkları yerler (pazar)',vals:uniq(DATA.map(d=>d.market)),disp:v=>v},
- {key:'our',label:'Bizim sektörler',vals:uniq(DATA.flatMap(d=>d.our)),disp:v=>v},
- {key:'own',label:'Kendi sektörleri',vals:uniq(DATA.map(d=>d.own)),disp:v=>v},
- {key:'zone',label:'Stant bölgesi',vals:uniq(DATA.map(d=>d.zone)).sort(),disp:v=>'Bölge '+v},
-];
-function buildPanel(){
- const p=document.getElementById('panel');
- p.innerHTML=FAC.map(f=>`<div class="facet"><div class="flabel">${f.label}</div><div class="chips">`+
-   f.vals.map(v=>`<span class="chip" data-k="${f.key}" data-v="${String(v).replace(/"/g,'&quot;')}">${f.dot?`<span class="dot" style="background:${f.dot(v)}"></span>`:''}${f.disp(v)}</span>`).join('')+
-   `</div></div>`).join('')+`<button class="clear" id="clr">tüm filtreleri temizle</button>`;
- p.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{
-   const k=c.dataset.k,v=c.dataset.v, set=sel[k], key=(k==='tier')?+v:v;
-   set.has(key)?set.delete(key):set.add(key); c.classList.toggle('on'); render();
- });
- document.getElementById('clr').onclick=()=>{Object.values(sel).forEach(s=>s.clear());p.querySelectorAll('.chip').forEach(c=>c.classList.remove('on'));render();};
+let groupBy="tier",query="";
+const ORD={
+ tier:{vals:[1,2,3,4],lbl:v=>TIERS[v][0]},
+ sizeTier:{vals:['Çok büyük','Büyük','Orta','KOBİ','Diğer'],lbl:v=>v+(v==='KOBİ'?' (tahmini)':'')},
+ segment:{vals:['Agrega/kum ocakları','Madenler','C&D / geri dönüşüm','Beton / hazır beton','İnşaat / şantiye su yönetimi'],lbl:v=>v},
+};
+function groups(rows){
+ const key=groupBy;
+ let vals;
+ if(ORD[key])vals=ORD[key].vals.slice();
+ else{const c={};rows.forEach(d=>c[d[key]]=(c[d[key]]||0)+1);vals=Object.keys(c).sort((a,b)=>c[b]-c[a]||a.localeCompare(b));}
+ if(key==='zone')vals=[...new Set(rows.map(d=>d.zone))].sort();
+ return vals.map(v=>({v,label:(ORD[key]?ORD[key].lbl(v):(key==='zone'?'Bölge '+v:(key==='mense'?(rows.find(d=>d.mense===v)||{}).flag+' '+v:v))),items:rows.filter(d=>String(d[key])===String(v))})).filter(g=>g.items.length);
 }
-function pass(d){
- if(query&&!d.firma.toLowerCase().includes(query))return false;
- if(sel.tier.size&&!sel.tier.has(d.tier))return false;
- if(sel.mense.size&&!sel.mense.has(d.mense))return false;
- if(sel.market.size&&!sel.market.has(d.market))return false;
- if(sel.own.size&&!sel.own.has(d.own))return false;
- if(sel.zone.size&&!sel.zone.has(d.zone))return false;
- if(sel.our.size&&!d.our.some(x=>sel.our.has(x)))return false;
- return true;
-}
-function chips(s,cls){if(!s)return"";return s.split(",").map(x=>x.trim()).filter(Boolean).map(x=>`<span class="tag ${cls}">${x}</span>`).join("")}
-function render(){
- const rows=DATA.filter(pass);
- const nf=Object.values(sel).reduce((a,s)=>a+s.size,0);
- document.getElementById('count').textContent=rows.length+" / "+DATA.length;
- document.getElementById('ftog').classList.toggle('act',nf>0);
- document.getElementById('ftog').textContent=nf>0?`⚙ Filtreler (${nf})`:'⚙ Filtreler';
- const g=document.getElementById('grid');
- g.innerHTML=rows.length?rows.map(d=>{
-  const[lbl,col]=TIERS[d.tier];const done=visited.has(d.firma);
-  const ct=[d.web?`<a class="ct" href="${d.web}" target="_blank" rel="noopener">🌐 web</a>`:'',
-            d.tel?`<a class="ct tel" href="tel:${d.tel.replace(/ /g,'')}">☎ ${d.tel}</a>`:'',
-            d.mail?`<a class="ct mail" href="mailto:${d.mail}">✉ e-posta</a>`:''].join('');
-  return `<div class="card ${done?'done':''}">
-   <div class="rail" style="background:${col}"></div>
-   <div class="body">
-    <div class="top">
-     <div><div class="fname">${d.firma}</div><div class="own">${d.own}</div>
-      <div class="meta"><span>${d.flag} ${d.mense}</span><span class="pill">${d.market}</span><span class="pill">Bölge ${d.zone}</span></div>
-      <span class="tierbadge ${d.temas?'kontak':''}" style="${d.temas?'':'background:'+col}">${d.temas?'★ '+lbl:lbl}</span>
-     </div>
-     <div class="stand"><small>STANT</small>${d.stand}</div>
+function chips(s){if(!s)return"";return s.split(",").map(x=>x.trim()).filter(Boolean).map(x=>`<span class="tag">${x}</span>`).join("")}
+function cardHTML(d){
+ const[lbl,col]=TIERS[d.tier];const done=d._done;
+ const ct=[d.web?`<a class="ct" href="${d.web}" target="_blank" rel="noopener">🌐 web</a>`:'',
+           d.tel?`<a class="ct tel" href="tel:${d.tel.replace(/ /g,'')}">☎ ${d.tel}</a>`:'',
+           d.mail?`<a class="ct mail" href="mailto:${d.mail}">✉ e-posta</a>`:''].join('');
+ return `<div class="card ${done?'done':''}">
+  <div class="rail" style="background:${col}"></div>
+  <div class="body">
+   <div class="top">
+    <div><div class="fname">${d.firma}</div><div class="own">${d.own}</div>
+     <div class="meta"><span>${d.flag} ${d.mense}</span><span class="pill">${d.market}</span><span class="pill">Bölge ${d.zone}</span></div>
+     <span class="tierbadge ${d.temas?'kontak':''}" style="${d.temas?'':'background:'+col}">${d.temas?'★ '+lbl:lbl}</span>
     </div>
-    <div class="neden">${d.neden}</div>
-    ${d.note?`<div class="note">${d.note}</div>`:''}
-    ${d.km?`<div class="prod"><div class="plabel km">KETMAK ürünleri</div><div class="tags">${chips(d.km,'km')}</div></div>`:''}
-    ${d.kp?`<div class="prod"><div class="plabel kp">KETPOL ürünleri</div><div class="tags">${chips(d.kp,'kp')}</div></div>`:''}
-    <div class="foot">${ct}<div class="visit" onclick="toggle('${d.firma.replace(/'/g,"\\'")}')"><span class="box"></span>${done?'Görüşüldü':'İşaretle'}</div></div>
-   </div></div>`}).join(""):'<div class="empty">Bu filtrelerle eşleşen firma yok.</div>';
+    <div class="stand"><small>STANT</small>${d.stand}</div>
+   </div>
+   <div class="neden">${d.neden}</div>
+   ${d.note?`<div class="note">${d.note}</div>`:''}
+   ${d.km?`<div class="prod"><div class="plabel">KETMAK ürün eşleşmesi</div><div class="tags">${chips(d.km)}</div></div>`:''}
+   <div class="foot">${ct}<div class="visit" onclick="toggle('${d.firma.replace(/'/g,"\\'")}')"><span class="box"></span>${done?'Görüşüldü':'İşaretle'}</div></div>
+  </div></div>`;
 }
-function toggle(f){visited.has(f)?visited.delete(f):visited.add(f);render()}
-document.getElementById('ftog').onclick=()=>document.getElementById('panel').classList.toggle('open');
-document.getElementById('q').oninput=e=>{query=e.target.value.toLowerCase();render()};
-buildPanel();render();
+function render(){
+ const rows=DATA.filter(d=>!query||d.firma.toLowerCase().includes(query));
+ document.getElementById("count").textContent=rows.length+" / "+DATA.length+" firma";
+ const gs=groups(rows);
+ document.getElementById("wrap").innerHTML=rows.length?gs.map(g=>
+  `<div class="section"><div class="shead"><span class="lbl">${g.label}</span><span class="num">${g.items.length}</span></div>
+   <div class="grid">${g.items.map(cardHTML).join("")}</div></div>`).join(""):'<div class="empty">Eşleşen firma yok.</div>';
+}
+function toggle(f){const d=DATA.find(x=>x.firma===f);d._done=!d._done;render()}
+document.querySelectorAll(".gbtn").forEach(b=>b.onclick=()=>{document.querySelectorAll(".gbtn").forEach(x=>x.classList.remove("on"));b.classList.add("on");groupBy=b.dataset.g;render()});
+document.getElementById("q").oninput=e=>{query=e.target.value.toLowerCase();render()};
+render();
 </script></body></html>
